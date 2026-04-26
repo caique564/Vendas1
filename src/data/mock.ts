@@ -1,0 +1,61 @@
+import { Product } from '../types';
+
+export const mockProducts: Product[] = [
+  {
+    id: '1',
+    name: 'Smartwatch Alpha Pro',
+    description: 'Monitoramento de saúde avançado, tela AMOLED brilhante e bateria de longa duração para acompanhar o seu ritmo.',
+    price: 1299.90,
+    category: 'Eletrônicos',
+    image: 'https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    stock: 45,
+    featured: true,
+  },
+  {
+    id: '2',
+    name: 'Fones de Ouvido Noise-Cancelling',
+    description: 'Imersão total na sua música com cancelamento de ruído ativo e som de altíssima fidelidade.',
+    price: 849.00,
+    category: 'Áudio',
+    image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    stock: 120,
+    featured: true,
+  },
+  {
+    id: '3',
+    name: 'Câmera Mirrorless XT',
+    description: 'Capture momentos perfeitos com sensor full-frame e lentes intercambiáveis. Qualidade profissional na sua mão.',
+    price: 5499.00,
+    category: 'Fotografia',
+    image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    stock: 12,
+  },
+  {
+    id: '4',
+    name: 'Mochila Minimalista Urban',
+    description: 'Design elegante para o dia a dia, com compartimentos impermeáveis e espaço dedicado para notebook.',
+    price: 349.50,
+    category: 'Acessórios',
+    image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    stock: 200,
+  },
+  {
+    id: '5',
+    name: 'Teclado Mecânico Wireless',
+    description: 'Switches táteis silenciosos, iluminação customizável e conectividade multi-dispositivo.',
+    price: 699.90,
+    category: 'Periféricos',
+    image: 'https://images.unsplash.com/photo-1595225476474-87563907a212?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    stock: 65,
+    featured: true,
+  },
+  {
+    id: '6',
+    name: 'Monitor UltraWide 34"',
+    description: 'Expanda sua produtividade com tela curva de alta resolução, cores precisas e taxa de atualização de 144Hz.',
+    price: 3200.00,
+    category: 'Eletrônicos',
+    image: 'https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    stock: 25,
+  }
+];
